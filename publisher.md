@@ -23,7 +23,7 @@ except:
     print("Could not send mail.")
 ```
 
-# Creating an HTML document
+## Creating an HTML document
 
 ```python
 import publisher
