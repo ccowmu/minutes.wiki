@@ -2,4 +2,4 @@ CCaWMU Minutes Repo! Start with the README. This wiki contains further documenta
 
 # Modules
 - mailer
-- publisher
+- [publisher](https://github.com/ccowmu/minutes/wiki/publisher)
